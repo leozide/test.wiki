@@ -1,0 +1,78 @@
+= Default keyboard shortcuts =
+
+You can change the default shortcut keys and assign secondary shortcuts by going to the Keyboard tab in the Preferences Dialog.
+
+=== File management ===
+||New Project||Ctrl+"N"||
+||Open Project||Ctrl+"O"||
+||Save Project||Ctrl+"S"||
+
+=== Edition functions ===
+||Undo||Ctrl+"Z"||
+||Redo||Ctrl+"Y"||
+||Cut||Ctrl+"X"||
+||Copy||Ctrl+"C"||
+||Paste||Ctrl+"V"||
+||Select All Pieces||Ctrl+"A"||
+
+=== Piece functions ===
+||Piece Insert||"Insert"||
+||Piece Delete||"Delete"||
+||Piece Group||Ctrl+"G"||
+||Piece Ungroup||Ctrl+"U"||
+||Hide Selected pieces||Ctrl+"H"||
+
+=== Camera selection and orientation ===
+||Camera Front||"F"||
+||Camera Back||"B"||
+||Camera Top||"T"||
+||Camera Bottom||"U"||
+||Camera Left||"L"||
+||Camera Right||"R"||
+||Camera Main||"M"||
+||Rotate View Mode||Shift+"T"||
+||Roll Camera Mode||Shift+"L"||
+||Zoom Mode||Shift+"Z"||
+||Pan Mode||Shift+"P"||
+
+=== Snap grid ===
+'''X/Y move'''
+||none||"0"||
+||1/20 Stud||"1"||
+||1/4 Stud||"2"||
+||1 Flat (1 plate height)||"3"||
+||1/2 Stud||"4"||
+||1 Stud||"5"||
+||2 Studs||"6"||
+||3 Studs||"7"||
+||4 Studs||"8"||
+||8 Studs||"9"||
+'''Z move'''
+||none||Shift+Ctrl+"0"||
+||1/20 Stud||Shift+Ctrl+"1"||
+||1/4 Stud||Shift+Ctrl+"2"||
+||1 Flat (1 plate height)||Shift+Ctrl+"3"||
+||1/2 Stud||Shift+Ctrl+"4"||
+||1 Stud||Shift+Ctrl+"5"||
+||1 Brick (1 brick height)||Shift+Ctrl+"6"||
+||2 Bricks||Shift+Ctrl+"7"||
+||4 Bricks||Shift+Ctrl+"8"||
+||8 Bricks||Shift+Ctrl+"9"||
+
+=== Angle snap ===
+||1°||Shift+"0"||
+||5°||Shift+"1"||
+||10°||Shift+"2"||
+||15°||Shift+"3"||
+||30°||Shift+"4"||
+||45°||Shift+"5"||
+||60°||Shift+"6"||
+||90°||Shift+"7"||
+||180°||Shift+"8"||
+
+=== Piece modifications functions ===
+||Move Mode||Shift+"M"||
+||Rotate Mode||Shift+"R"||
+||Eraser Mode||Shift+"E"||
+||Paint Mode||Shift+"N"||
+

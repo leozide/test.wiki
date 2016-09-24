@@ -1,0 +1,45 @@
+= Snap Grid =
+
+In order to ease precise piece movements, move distances can be constrained to discrete values. The snap grid size can be chosen coarse for rapid brick positionning or finer for precise adjustments.
+
+'''''Tip: '''This grid constrains move distances, not pieces positions.''
+
+Because bricks are higher than they are wide (the height of a brick is 6/5 of the distance between studs), the snap grid size can have different values in the Z direction and in the X/Y directions. But of course you can choose to have grid sizes equal in all directions. This is useful for Technic modelling or for SNOT constructions (Stud Not On Top).
+
+[[Image(snap_menu.2.png, nolink)]]
+
+The grid sizes are displayed on the right end of the status bar. If you click in this area, a pop-up menu appears, allowing easy modifications of the grid sizes. Select a value in the left column of this menu to change X/Y values, in the right column to modify Z step size.
+
+You can also change grid size using keyboard shortcuts. Default keys are 0, 1 ... 9 for X/Y sizes, Shift + Cntrl + 0, 1 ... 9 for Z sizes.
+
+[[Image(snap_ctrl.png, nolink)]]
+
+'''''Tip: '''The "3D Snap Toggle" button of the main toolbar allows to enable or disable snapping action selectively without changing grids.''
+
+
+
+=== Grids for X/Y ===
+||Grid name||Status display||Grid size[[BR]](LeoCAD units)||Shortcut key||
+||none||0||no snap||0||
+||1/20 Stud||1/20S||0.5||1||
+||1/4 Stud||1/4S||2.5||2||
+||1 Flat||1F||4 (1 plate height)||3||
+||1/2 Stud||1/2S||5||4||
+||1 Stud||1S||10||5||
+||2 Studs||2S||20||6||
+||3 Studs||3S||30||7||
+||4 Studs||4S||40||8||
+||8 Studs||8S||80||9||
+
+=== Grids for Z ===
+||Grid name||Status display||Grid size[[BR]](LeoCAD units)||Shortcut key[[BR]](use Cntrl+Shift+key)||
+||none||0||no snap||0||
+||1/20 Stud||1/20S||0.5||1||
+||1/4 Stud||1/4S||2.5||2||
+||1 Flat||1F||4 (1 plate height)||3||
+||1/2 Stud||1/2S||5||4||
+||1 Stud||1S||10||5||
+||1 Brick||1B||12 (1 brick height)||6||
+||2 Bricks||2B||24||7||
+||4 Bricks||4B||48||8||
+||8 Bricks||8B||96||9||

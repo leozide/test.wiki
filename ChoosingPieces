@@ -1,0 +1,25 @@
+== Choosing pieces ==
+
+||[[Image(catego1.png, nolink)]]||The right side of LeoCAD window shows a piece selection tree, topped with a piece preview window. [[BR]][[BR]]Pieces are organised in categories ("Plate", "Brick"...) that gather parts with the same keywords in their name. See [wiki:ManagingCategories Managing Categories] for more details.||
+||[[Image(catego2.png, nolink)]]||Patterned pieces (xxxbrick with soandsopattern) appears as sub-categories of the simple un-patterned part.||
+
+'''''Tip:''' To unfold a highlited category, you may:''
+
+  * Double click on its name.
+  * Click on the little '+' sign next to the name.
+  * Press the right arrow key or '+' key of the numeric keypad
+
+''To close a highlited category, you may:''
+  * Double click on its name.
+  * Click on the little '-' sign next to the name.
+  * Press the left arrow key (once if you are focused on category name, twice if you are focused on a piece of the category).
+
+||[[Image(catego3.png, nolink)]]||When you click on a piece in the list (it is ready to be [wiki:AddingPieces added to the drawing]), it is shown in the preview window. Image sized is automatically adjusted to fit window size.[[BR]][[BR]]You may rotate the piece in the preview (click and drag inside the window), zoom on it (click and drag up/down using right mouse button) and reset to default auto-zoom (double click)
+
+== Searching for pieces ==
+It may be difficult to locate a particular piece lost in the thousands of parts available. 
+
+||[[Image(search1.png, nolink)]]||You may search for keywords in piece names. Enter a word in the combo-box below the piece list, then press "Enter". The "Search Results" category now shows all pieces whose name contains the searched string.[[BR]][[BR]]'''''Tip:''' If LeoCAD completes the name while you type, and that doesn't match what you need, simply hit "Del" key before "Enter"''||
+||[[Image(search2.png, nolink)]]||More powerful searches can be done using [wiki:SearchOperators logical operators] between keywords. For example, "spoke & wheel" returns all spoked wheels. "technic | electric" gives all parts either Technic or electric. See [wiki:SearchOperators Search Operators] for more details.||
+
+||[[Image(search3.png, nolink)]]||If you have no idea of the name of the desired piece, or if you want to look for a specific shape, you may use the piece preview to find it. Open one or several categories, select the first piece of the list, then hit "down arrow" on the keyboard to browse through all parts. LeoCAD piece preview is fast enough even on a modest computer, so this approach may be effective.[[BR]][[BR]]'''''Tip:''' To visually search within all ppieces of LeoCAD library, first do a search for an empty string (Hit "Enter" in the empty combo-box below the piece list). The "Search Results" category now contains all the pieces of the library.''||

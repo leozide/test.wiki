@@ -1,0 +1,20 @@
+= Rotating pieces =
+
+=== Single piece ===
+
+||[[Image(rotate_circles.png, nolink)]]||A selected piece may be rotated using the "Piece Rotate" tool [[Image(rotate_piece.png, nolink)]]. A colored three circle overlay appears, centered on the origin of the piece.||
+||[[Image(rotate-x.png, nolink)]][[BR]][[Image(rotated-x.png, nolink)]]||Place mouse cursor close to one of the circles, then click and drag. A colored sector and rotation angle measure (in degrees) appear, allowing exact control.[[BR]][[BR]]The arrow on the circle shows the direction of rotation.||
+||[[Image(angle_display.png, nolink)]]||The piece is rotated in fixed angle increments controlled by the [wiki:AngleSnap angle snap] value. This value is displayed on the right of the status bar.||
+||[[Image(xyz-rot.png, nolink)]]|| - Red circle performs rotation around X axis[[BR]] - Green circle performs rotation around Y axis[[BR]] - Blue circle performs rotation around Z axis.[[BR]][[BR]]You may also perform rotations using keyboard shortcuts. With default key mapping, Shift + arrow keys rotate around X/Y axis, while Shift + PgUP/PgDn rotate around Z axis.||
+||[[Image(hinge2.png, nolink)]][[BR]][[Image(hinge1.png, nolink)]]||The origin of a piece, used by LeoCAD as rotation center, has been defined when the piece was modelled. Sometimes it has been correctly places at the position where you want the piece to rotate, sometimes it is much more questionnable, or there are several rotation center that make sense (for example Technic bricks). In this case, you can use a helper piece (see below).
+
+=== Multiple pieces ===
+
+||[[Image(rot-mult5.png, nolink)]][[BR]][[Image(rot-mult6.png, nolink)]]||The same operations apply for a [wiki:MultipleSelection multiple selection of pieces]. The question is: where is located the rotation center in that case?[[BR]][[BR]]If there is no [wiki:MultipleSelection#Activepiece active piece] in the group (piece with blue outline), the rotation center is located on the geometrical center of all selected pieces. This works well for a symmetrical group of pieces.||
+||[[Image(rot-mult1.png, nolink)]][[BR]][[Image(rot-mult2.png, nolink)]]||But the center of rotation is probably wrong if the group is not symmetrical, as shown here.||
+||[[Image(rot-mult3.png, nolink)]][[BR]][[Image(rot-mult4.png, nolink)]]||If there is an [wiki:MultipleSelection#Activepiece active piece] (outlined with a blue border), the rotation center is placed on the origin of the piece. For more details, see MultipleSelection.||
+
+=== Use of helper piece ===
+
+||[[Image(helper1.png, nolink)]]||If you want to rotate something for which no possible center of rotation fits your needs, you may temporarily add a piece whose origin is located at the right place.||
+||[[Image(helper2.png, nolink)]]||Thin, long piece (Technical axles, Bar Light sabre blade) are fine for that job. [[BR]][[BR]]- Select all pieces to be rotated including the helper piece. Make sure that this one is the [wiki:MultipleSelection#Activepiece active piece].[[BR]]- Perform the rotation.[[BR]]- Delete the helper piece.||

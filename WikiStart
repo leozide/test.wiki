@@ -1,0 +1,40 @@
+= Welcome to the LeoCAD Home Page =
+
+LeoCAD is a CAD program for creating virtual LEGO models. It has an easy to use interface and currently includes over 6000 different pieces created by the [http://www.ldraw.org LDraw] community.
+
+If you have any questions, suggestions or comments feel free to send an email to the [https://list.gerf.org/listinfo/leocad LeoCAD mailing list].
+
+
+= Quick Start =
+
+  * LeoCAD for Windows: Simply download the latest version of the LeoCAD installer from the [http://www.leocad.org/files/ downloads page], run it and follow the installation instructions.
+
+  * LeoCAD for Linux: If LeoCAD is not available from your distribution's package manager you'll need to [http://www.leocad.org/files/ download] the source code and [wiki:CompilingGuide compile] your own binary. You'll also need to  [http://www.leocad.org/files/ download] and install a PartsLibrary.
+
+  * LeoCAD for Mac OS X: Download the latest version of the LeoCAD dmg package from the [http://www.leocad.org/files/ downloads page], open it and drag its contents to your Applications folder.
+
+
+
+= Documentation =
+
+  * [wiki:BasicTutorial Basic Tutorial]
+  * [wiki:LeoCadDoc LeoCAD Documentation] (work in progress)
+  * [wiki:FAQ LeoCAD FAQ]
+  * [wiki:Legal Legal Stuff]
+
+= Developer Resources =
+
+  * CompilingGuide
+  * MetaCommands
+  * CodingConventions
+  * [wiki:LeoCAMSetup LeoCAM Windows Setup download (First Release)]
+  * VersionHistory
+
+
+[[Image(AntarcticInvasion.jpg, nolink)]][[BR]]
+Model created in LeoCAD and rendered with 3DS Max by Bert Dol
+
+
+This page is not editable to prevent spam but you can modify all other pages simply by using your web-browser. Login and then click on the "Edit this page" link at the bottom of the page. The WikiFormatting page has a detailed description of available Wiki formatting commands.
+
+For a complete list of local wiki pages, see TitleIndex.
